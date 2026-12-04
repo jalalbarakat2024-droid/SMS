@@ -1,0 +1,6 @@
+{
+  "name": "ERP WinForms Purchase Invoice Studio (.NET 8)",
+  "description": "إدارة وترحيل فواتير المشتريات لنظام ERP بلغة C# .NET 8 WinForms مع طبقات DAL و BLL والقيد المحاسبي وقاعدة المصمم المقدسة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
